@@ -1,0 +1,1 @@
+export { PostsLazy as default } from './lazy';

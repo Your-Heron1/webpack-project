@@ -1,0 +1,27 @@
+{
+	"compilerOptions": {
+		"outDir": "./dist",
+		"rootDir": "./",
+		"noImplicitAny": true,
+		"target": "esnext",
+		"jsx": "react-jsx",
+		"allowJs": true,
+		"module": "ESNext",
+		"moduleResolution": "bundler",
+		"esModuleInterop": true,
+		"allowSyntheticDefaultImports": true,
+		"resolveJsonModule": true,
+		"isolatedModules": true,
+		"paths": {
+			"@/*": ["./src/*"],
+		}
+	},
+	"ts-node": {
+		"compilerOptions": {
+			"module": "CommonJS",
+			"moduleResolution": "node16",
+		}
+	},
+	"include": ["src/**/*"],
+	"exclude": ["node_modules"]
+}
